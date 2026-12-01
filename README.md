@@ -19,7 +19,7 @@ Before Syvora, I owned the complete application at **The Meask**: React apps end
 |---|---|---|
 | [Chatify](https://github.com/Rajdiwate/Chatify) | Real-time 1-to-1 and group chat on microservices. Messages go through Kafka into PostgreSQL in batches, and failed inserts are retried, so none are lost. | React, Node.js, Socket.io, Redis, Kafka, PostgreSQL, Prisma |
 | [CodeDeployr](https://github.com/Rajdiwate/CodeDeployr) | A deployment platform for React and static sites. Builds are queued through Kafka and each one runs in a sandboxed Docker container. | TypeScript, Next.js, Kafka, Docker |
-| [E-commerce Backend](https://github.com/Rajdiwate/Ecommerce-NodeJs-) | An e-commerce backend with JWT access and refresh tokens, avatar uploads and password reset. | Node.js, Express, MongoDB |
+| [ShopNest](https://github.com/Rajdiwate/ShopNest) | An online store with a cart, checkout through Razorpay or cash on delivery, and an admin area. The server prices every order and checks each payment's signature, so the browser can't change what it pays. | React, TypeScript, Redux Toolkit, Node.js, Express, MongoDB, Razorpay |
 
 ## Tech
 
