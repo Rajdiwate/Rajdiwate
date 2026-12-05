@@ -17,6 +17,7 @@ Before Syvora, I owned the complete application at **The Meask**: React apps end
 
 | Project | What it is | Stack |
 |---|---|---|
+| [QuickApply](https://github.com/Rajdiwate/Quick-Apply) | A Chrome extension for job hunting. It fills the application form on screen from a profile written once, with every value shown for review, and drafts recruiter emails from a LinkedIn post using a fixed template, then sends them through Gmail with the resume attached. Claude fills only the blanks; the resume never leaves the browser. | TypeScript, Chrome MV3, Claude API, Gmail API, esbuild, Vitest |
 | [Chatify](https://github.com/Rajdiwate/Chatify) | Real-time 1-to-1 and group chat on microservices. Messages go through Kafka into PostgreSQL in batches, and failed inserts are retried, so none are lost. | React, Node.js, Socket.io, Redis, Kafka, PostgreSQL, Prisma |
 | [CodeDeployr](https://github.com/Rajdiwate/CodeDeployr) | A deployment platform for React and static sites. Builds are queued through Kafka and each one runs in a sandboxed Docker container. | TypeScript, Next.js, Kafka, Docker |
 | [ShopNest](https://github.com/Rajdiwate/ShopNest) · [Live](https://client-zeta-ten-91.vercel.app) | An online store with a cart, checkout through Razorpay or cash on delivery, and an admin area. The server prices every order and checks each payment's signature, so the browser can't change what it pays. | React, TypeScript, Redux Toolkit, Node.js, Express, MongoDB, Razorpay |
